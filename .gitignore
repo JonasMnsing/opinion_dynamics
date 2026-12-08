@@ -1,1 +1,49 @@
+# --- Python Bytecode & Build-Artefakte ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtuelle Umgebungen ---
+.venv/
+venv/
+env/
+.conda/
+
+# --- Tests, Coverage & Tool-Caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Simulationsdaten & generierte Ergebnisse ---
+# Rohdaten/Outputs nicht ins Repo committen (nur Code & kleine Beispiel-Configs)
+data/raw/
+data/processed/
+results/
+outputs/
 *.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+
+# --- IDEs & Betriebssystem ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
