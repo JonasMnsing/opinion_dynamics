@@ -21,7 +21,7 @@ $$F_i = \frac{1}{2} x_i \sum_{j \neq i} w_{ij} (p_j - s_j) - \frac{1}{2} \sum_{j
 
 where $\gamma_{\text{self}} \ge 0$ controls self-reinforcement and $h_i \sim \mathcal{U}(-p_{\text{noise}}, p_{\text{noise}})$ represents additive social noise. The opinion updates according to
 
-$$x_i(t + 1) = \begin{cases} -\operatorname{sign}(F_i) & \text{for } \beta = \infty \text{ (classical discrete model)}, \\ -\tanh(\beta F_i) & \text{for } 0 \lt \beta \lt \infty \text{ (continuous opinion regime)}. \end{cases}$$
+$$x_i(t + 1) = \begin{cases} -sign(F_i) & \text{for } \beta = \infty \text{ (classical discrete model)}, \\ -\tanh(\beta F_i) & \text{for } 0 \lt \beta \lt \infty \text{ (continuous opinion regime)}. \end{cases}$$
 
 ---
 
